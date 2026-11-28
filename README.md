@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/39/19/8c/39198c1f35cc1f48fb77944af9333918.gif" width="220"/>
+<img src="https://i.pinimg.com/736x/7e/05/fc/7e05fcb2638b1e3cbda18818977608d1.jpg" width="220"/>
 
 # 「 PrivateHack 」
 
@@ -36,7 +36,7 @@ namespace privatehack
 {
     const char* Languages = "C++, Rust, C#, Python";
     const char* Specialty = "Reverse Engineering";
-    const char* Tools = "IDA Pro";
+    const char* Tools     = "IDA Pro";
     const char* Platforms = "Windows & Linux";
 }
 ```
