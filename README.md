@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/7e/05/fc/7e05fcb2638b1e3cbda18818977608d1.jpg" width="220"/>
+<img src="https://clienthub.fun/7e05fcb2638b1e3cbda18818977608d1-removebg-preview.png" width="220"/>
 
 # 「 PrivateHack 」
 
