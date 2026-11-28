@@ -1,56 +1,52 @@
-<!-- Anime Black & White GitHub Profile -->
 
 <div align="center">
 
-<img src="https://i.pinimg.com/originals/0a/d7/35/0ad735f722522d9a424b2a018ff63319.gif" width="180" style="border-radius:20px; border:3px solid white;" />
+<img src="https://i.pinimg.com/originals/0a/d7/35/0ad735f722522d9a424b2a018ff63319.gif" width="200"/>
 
-# ☾ Salute ☽
-### ` Developer • C++ `
+# 「 Salute 」
 
-<p>
-  <img src="https://img.shields.io/badge/Theme-Black%20%26%20White-white?style=for-the-badge&logo=ghost&logoColor=black&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/Anime-Aesthetic-black?style=for-the-badge&logo=anilist&logoColor=white"/>
-</p>
+`C++ / Rust Developer`
 
-<!-- Visitor Counter -->
-<img src="https://camo.githubusercontent.com/0ac7f165370821b30a1138c9e13003df16578b5efbe0fca19e020aa87dcc8064/68747470733a2f2f636f756e7465722e6c756e6f7869612e6e65742f6765742f40766d7070726f746563743f7468656d653d61736f756c" />
+<sub>Low-Level Programming · Reverse Engineering</sub>
 
-</div>
+<br><br>
+
+<img src="https://counter.lunoxia.net/get/@vmpprotect?theme=asoul"/>
 
 ---
 
-<div align="center">
+### Languages
 
-## 🖤 Connect With Me
+<img src="https://skillicons.dev/icons?i=cpp,rust,cs,python&theme=dark"/>
 
-<a href="https://www.youtube.com/@hatesalute" target="_blank">
-  <img src="https://skillicons.dev/icons?i=jenkins" height="45"/>
-</a>
+### Development Tools
 
-<a href="https://discord.gg/loader" target="_blank">
-  <img src="https://skillicons.dev/icons?i=discord" height="45"/>
-</a>
-
-</div>
+<img src="https://skillicons.dev/icons?i=visualstudio,git,windows,linux&theme=dark"/>
 
 ---
 
-<div align="center">
-
-## ⚔️ Languages & Tools
-
-<img src="https://skillicons.dev/icons?i=cpp,cs,python,visualstudio,git,linux" />
+### About Me
 
 </div>
-
----
-
-<div align="center">
-
-## ☯ About Me
 
 ```txt
-> C++ DEV
-> Top G at ida
-> Windows & Linux
-> Reverse Engineering
+C++ & Rust Programming
+Reverse Engineering
+IDA Pro
+Windows & Linux
+```
+
+<div align="center">
+
+---
+
+### Connections
+
+<a href="https://www.youtube.com/@hatesalute">
+  <img src="https://img.shields.io/badge/YouTube-111111?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+<a href="https://discord.gg/loader">
+  <img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=white"/>
+</a>
+
+</div>
